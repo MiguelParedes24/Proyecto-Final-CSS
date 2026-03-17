@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appwise Music - Proyecto Final</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <aside class="sidebar">
+        <div class="logo">
+          <span class="material-symbols-outlined icon">headphones</span>
+          <span class="logo-text">AppwiseMusic</span>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li class="active">
+              <a href="#"><span class="material-symbols-outlined icon">home</span>Inicio</a>
+            </li>
+            <li>
+              <a href="#"><span class="material-symbols-outlined icon">search</span>Buscar</a>
+            </li>
+            <li>
+              <a href="#"><span class="material-symbols-outlined icon">library_music</span>Biblioteca</a>
+            </li>
+          </ul>
+
+          <hr class="divider" />
+
+          <div class="playlist-list">
+            <h3>Tus Playlists</h3>
+            <ul>
+              <li><a href="#">Playlist para codear</a></li>
+              <li><a href="#">Lo Fi Beats 2024</a></li>
+              <li><a href="#">Rock Nacional</a></li>
+            </ul>
+          </div>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-bar">
+          <div class="nav-buttons">
+            <button class="nav-btn"><span class="material-symbols-outlined">chevron_left</span></button>
+            <button class="nav-btn"><span class="material-symbols-outlined">chevron_right</span></button>
+          </div>
+
+          <div class="user-actions">
+            <button class="premium-btn">Explorar Premium</button>
+            <div class="user-profile">
+              <span class="user-avatar">N</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="content-section">
+          <h1 class="section-title">Hecho para ti</h1>
+
+          <div class="card-grid">
+            <div class="card">
+              <div class="card-image lo-fi"></div>
+              <div class="card-details">
+                <h3>Lo-Fi Coding</h3>
+                <p>Beats para concentrarse al máximo.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image rock"></div>
+              <div class="card-details">
+                <h3>Rock Clásico</h3>
+                <p>Leyendas de la guitarra.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image tech"></div>
+              <div class="card-details">
+                <h3>Podcasts Tech</h3>
+                <p>Noticias de desarrollo web.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image electro"></div>
+              <div class="card-details">
+                <h3>Electrónica</h3>
+                <p>Para subir la energía.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-image fiesta"></div>
+              <div class="card-details">
+                <h3>Fiesta 2024</h3>
+                <p>Los hits del momento.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="player">
+        <div class="track-info">
+          <div class="player-cover lo-fi"></div>
+          <div class="text">
+            <p class="player-title">Bug en Producción</p>
+            <p class="player-artist">Los Programadores</p>
+          </div>
+        </div>
+
+        <div class="player-controls">
+          <div class="control-buttons">
+            <button class="control-btn">
+              <span class="material-symbols-outlined">skip_previous</span>
+            </button>
+            <button class="control-btn play-pause-btn">
+              <span class="material-symbols-outlined">play_arrow</span>
+            </button>
+            <button class="control-btn">
+              <span class="material-symbols-outlined">skip_next</span>
+            </button>
+          </div>
+          <div class="progress-bar-container">
+            <span class="time start-time">1:23</span>
+            <div class="progress-bar-line">
+              <div class="progress-filled"></div>
+            </div>
+            <span class="time end-time">3:45</span>
+          </div>
+        </div>
+        <div class="extra-controls">
+          <button class="control-btn">
+            <span class="material-symbols-outlined">volume_up</span>
+          </button>
+          <div class="progress-bar-volume">
+            <div class="progress-filled"></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
